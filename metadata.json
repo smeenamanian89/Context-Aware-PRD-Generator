@@ -1,0 +1,5 @@
+{
+  "name": "Context-Aware PRD Generator",
+  "description": "Generates Product Requirement Documents automatically from fragmented data like competitor docs, user interviews, analytics dashboards, and past PRDs, scoring features based on business impact.",
+  "requestFramePermissions": []
+}
